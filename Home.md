@@ -8,6 +8,12 @@ To learn more about FIX, see [FIX Trading Community](http://www.fixtradingcommun
 
 "Timpani" has no intrinsic meaning. FIX Trading Community is developing orchestration tools for FIX, and we just decided to use musical instruments as project names.
 
+# Business layer
+
+Although this project was conceived mainly as a technology demonstration, the real value of FIX is mostly in its semantics. Everyone familiar with FIX has a shared understanding of important business concepts, such as order states, instrument identifiers, and various kinds of participants in markets.
+
+Timpani demonstrates FIX semantics of reference data about securities to trade. A client submits a Security Definition Request, and the server responds with every Security Definition that matches the request criteria. The client may just ask for all the characteristics of one security with a given symbol, or may request all securities within these categories: Security Type, CFI Code, Product, Security Group, Trading Session ID, Market ID, Market Segment ID or Security Exchange. Such a request may return hundreds or even thousands of securities.
+
 # Technologies
 
 ## WebSocket
