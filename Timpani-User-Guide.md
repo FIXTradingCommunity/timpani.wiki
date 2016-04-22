@@ -55,6 +55,8 @@ Jetty will find the WAR file in its configuration and start the Timpani servlet.
 
 ## Step 3: Load the query page in a browser
 
+![Query page](https://github.com/FIXTradingCommunity/timpani/wiki/images/queryscreenshot.png)
+
 ### Connecting
 
 By default, the static HTML page is located at root level on port 8080, but this configuration can easily be changed.
@@ -78,4 +80,3 @@ The dropdown lists all the supported criteria for searching for security definit
 Enter the key value to search for. For example, if you selected "CFI Code" as the search criterion, enter a code to match. 
 
 Press the Request button. All matching security definitions will be displayed. If none match, a result is returned with the value `SecurityRequestResult.NoInstrumentsFound`. If an error occurs like datastore unavailable, the result will contain `SecurityRequestResult.InstrumentDataTemporarilyUnavailable`.
-
