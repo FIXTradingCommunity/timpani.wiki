@@ -45,6 +45,10 @@ The only MongoDB setting currently implemented is the host or hosts of the Mongo
 
 See MongoDB documentation for details. At minimum, the `--dbpath` parameter must be supplied to tell the system where to physically store the database.
 
+### Populating the database
+
+In order to fulfill queries, the database must first be populated with security definitions. The application provides a sample bulk loader in class `org.fixtrading.timpani.securitydef.datastore.loader.TagValueSourceBulkLoader`. It parses a file of security definitions in tag=value encoding and loads them into MongoDB. A free source of security definitions is available on CME's FTP site. With some alterations perhaps, this loader should work for other markets that provide reference data in FIX.
+
 ## Step 2: Start Jetty
 
 Jetty will find the WAR file in its configuration and start the Timpani servlet. The servlet contains a MongoDB client driver to communicate with the datastore.
